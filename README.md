@@ -6,7 +6,7 @@ Install Juan’s command-line tools with Homebrew.
 
 The tap follows each tool’s published npm releases. Its formulae supply their own Node runtime, so you can use Homebrew for installation and upgrades.
 
-<a href="https://chapa.thecreativetoken.com/u/juan294"><img src="https://chapa.thecreativetoken.com/u/juan294/badge.svg" alt="Juan González’s Chapa impact badge" width="360" /></a>
+<a href="https://chapa.thecreativetoken.com/u/juan294"><img src="https://chapa.thecreativetoken.com/u/juan294/badge.svg" alt="Juan González’s Chapa impact badge" width="100%" /></a>
 
 ## Get started
 
