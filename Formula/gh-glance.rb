@@ -1,8 +1,8 @@
 class GhGlance < Formula
   desc "Live-refreshing GitHub dashboard for your terminal"
   homepage "https://github.com/juan294/gh-glance"
-  url "https://registry.npmjs.org/gh-glance/-/gh-glance-0.21.0.tgz"
-  sha256 "a7d20b1727804b0555ab5f95c3dac40df3e1bf5431809807c5cce5eaf1276b63"
+  url "https://registry.npmjs.org/gh-glance/-/gh-glance-0.22.0.tgz"
+  sha256 "4930e0e8defa897c55661cd3ce5e3cc01a1284c9ee991013075b6c738f82da2d"
   license "MIT"
 
   # Use the Node LTS release qualified by upstream's release gate.
