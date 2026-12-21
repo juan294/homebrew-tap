@@ -1,8 +1,8 @@
 class Summon < Formula
   desc "Launch multi-pane Ghostty or Rex workspaces with one command"
   homepage "https://github.com/juan294/summon"
-  url "https://registry.npmjs.org/summon-ws/-/summon-ws-2.3.8.tgz"
-  sha256 "e9fe0bdea2df37939f0afbf3b5aff379e43b95b3075282eec0ca825d2fc714ec"
+  url "https://registry.npmjs.org/summon-ws/-/summon-ws-2.3.9.tgz"
+  sha256 "3c8b52bee7a5b004584b6eeacb19f4f7cb0d71d9718417ef07f2346acd662025"
   license "MIT"
 
   # Use the Node LTS release qualified by upstream's release gate.
