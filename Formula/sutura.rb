@@ -1,8 +1,8 @@
 class Sutura < Formula
   desc "Verified self-healing CI for GitHub Actions"
   homepage "https://github.com/juan294/sutura"
-  url "https://registry.npmjs.org/sutura/-/sutura-0.5.3.tgz"
-  sha256 "f8ba1bdd29d5d38e70e65d1fdeb5ace2c3799ab620646ca8e4c68917984c570e"
+  url "https://registry.npmjs.org/sutura/-/sutura-0.5.4.tgz"
+  sha256 "3184222c4ba66316ed71f1c8c4dfbf65a2a7d88bfa9039ee937f2acbfa1bd96e"
   license "MIT"
 
   # Use the Node LTS release qualified by upstream's release gate.
